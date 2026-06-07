@@ -290,6 +290,8 @@ X_train, X_test, y_train, y_test = split_data(df_feat)
 
 from sklearn.metrics import roc_curve, auc as sk_auc, precision_recall_curve
 
+import utils.transport
+import utils.session
 lr  = train_logistic_regression(X_train, y_train)
 rf  = train_random_forest(X_train, y_train)
 xgb, xgb_threshold = train_xgboost(X_train, y_train)

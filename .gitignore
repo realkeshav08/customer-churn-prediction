@@ -34,7 +34,6 @@ env/
 ENV/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -48,8 +47,6 @@ Thumbs.db
 # (Intentionally tracked: reports/figures/*.png and reports/model_metrics.json)
 
 # Secrets and credentials - never commit these
-.env
-.env.*
 *.env
 secrets.json
 credentials.json
@@ -57,3 +54,5 @@ config.local.*
 *_secret*
 *_credentials*
 api_keys*
+config.bat
+node_modules
